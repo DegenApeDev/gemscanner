@@ -1,0 +1,96 @@
+
+2025-12-10T22:10:09.194013+00:00 - Found gem
+
+    🚀 Potential Gem Found! 🚀
+    -------------------------
+    Pair: mubarakah/WBNB
+    Name: mubarakah
+    Price: $0.0000580900
+    Liquidity: $31,863.18
+    1h Volume: $5,349.84
+    1h Change: +10.96%
+    Age: 1100.3 minutes
+    DexScreener: https://dexscreener.com/bsc/0xa4143660c6BEd3b5f7ad0aa124B09D7A9d9e8bdE
+    -------------------------
+    
+==================================================
+
+2025-12-11T01:23:13.018425+00:00 - Found gem
+
+    🚀 Potential Gem Found! 🚀
+    -------------------------
+    Pair: IMG3/SOL
+    Name: IMG 3.0
+    Price: $0.0000142300
+    Liquidity: $8,499.00
+    1h Volume: $3,110.41
+    1h Change: +53.96%
+    Age: 338.3 minutes
+    DexScreener: https://dexscreener.com/solana/Go6GG1amsf7bbFxqFQ5oygCSdnQ6k9Mfv7apnyNP6xFT
+    -------------------------
+    
+==================================================
+
+2025-12-11T01:24:46.518391+00:00 - Found gem
+
+    🚀 Potential Gem Found! 🚀
+    -------------------------
+    Pair: IMG3/SOL
+    Name: IMG 3.0
+    Price: $0.0000143000
+    Liquidity: $8,523.24
+    1h Volume: $3,143.38
+    1h Change: +55.45%
+    Age: 339.8 minutes
+    DexScreener: https://dexscreener.com/solana/Go6GG1amsf7bbFxqFQ5oygCSdnQ6k9Mfv7apnyNP6xFT
+    -------------------------
+    
+==================================================
+
+2025-12-11T01:26:43.703802+00:00 - Found gem
+
+    🚀 Potential Gem Found! 🚀
+    -------------------------
+    Pair: IMG3/SOL
+    Name: IMG 3.0
+    Price: $0.0000143900
+    Liquidity: $8,559.10
+    1h Volume: $2,946.57
+    1h Change: +77.31%
+    Age: 341.8 minutes
+    DexScreener: https://dexscreener.com/solana/Go6GG1amsf7bbFxqFQ5oygCSdnQ6k9Mfv7apnyNP6xFT
+    -------------------------
+    
+==================================================
+
+2025-12-11T01:27:17.761739+00:00 - Found gem
+
+    🚀 Potential Gem Found! 🚀
+    -------------------------
+    Pair: IMG3/SOL
+    Name: IMG 3.0
+    Price: $0.0000143900
+    Liquidity: $8,559.10
+    1h Volume: $2,946.57
+    1h Change: +77.31%
+    Age: 342.4 minutes
+    DexScreener: https://dexscreener.com/solana/Go6GG1amsf7bbFxqFQ5oygCSdnQ6k9Mfv7apnyNP6xFT
+    -------------------------
+    
+==================================================
+
+2025-12-11T01:40:01.307225+00:00 - Found gem
+
+    🚀 Potential Gem Found! 🚀
+    -------------------------
+    Pair: IMG3/SOL
+    Name: IMG 3.0
+    Price: $0.0000168800
+    Liquidity: $9,287.91
+    1h Volume: $3,941.96
+    1h Change: +118.00%
+    Age: 355.1 minutes
+    DexScreener: https://dexscreener.com/solana/Go6GG1amsf7bbFxqFQ5oygCSdnQ6k9Mfv7apnyNP6xFT
+    -------------------------
+    
+==================================================

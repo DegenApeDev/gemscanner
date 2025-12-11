@@ -1,0 +1,64 @@
+{
+  "kol_wallets": [
+    {
+      "name": "sllingoor",
+      "wallet": "6mWEJG9LoRdto8TwTdZxmnJpkXpTsEerizcGiCNZvzXd",
+      "description": "Top memecoin trader - high volume buys"
+    },
+    {
+      "name": "clukz",
+      "wallet": "G6fUXjMKPJzCY1rveAE6Qm7wy5U3vZgKDJmN1VPAdiZC",
+      "description": "Influential KOL - early adopter"
+    },
+    {
+      "name": "chester",
+      "wallet": "PMJA8UQDyWTFw2Smhyp9jGA6aTaP7jKHR7BPudrgyYN",
+      "description": "Professional trader - consistent performer"
+    },
+    {
+      "name": "ozark",
+      "wallet": "DZAa55HwXgv5hStwaTEJGXZz1DhHejvpb7Yr762urXam",
+      "description": "High profile memecoin specialist"
+    },
+    {
+      "name": "Casino",
+      "wallet": "8rvAsDKeAcEjEkiZMug9k8v1y8mW6gQQiMobd89Uy7qR",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "Giann",
+      "wallet": "GNrmKZCxYyNiSUsjduwwPJzhed3LATjciiKVuSGrsHEC",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "Heyitsyolo",
+      "wallet": "Av3xWHJ5EsoLZag6pr7LKbrGgLRTaykXomDD5kBhL9YQ",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "Keano",
+      "wallet": "Ez2jp3rwXUbaTx7XwiHGaWVgTPFdzJoSg8TopqbxfaJN",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "Sheep",
+      "wallet": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "Spuno",
+      "wallet": "GfXQesPe3Zuwg8JhAt6Cg8euJDTVx751enp9EQQmhzPH",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "West",
+      "wallet": "JDd3hy3gQn2V982mi1zqhNqUw1GfV2UL6g76STojCJPN",
+      "description": "DEX aggregator expert"
+    },
+    {
+      "name": "zeropnl",
+      "wallet": "4xY9T1Q7foJzJsJ6YZDSsfp9zkzeZsXnxd45SixduMmr",
+      "description": "DEX aggregator expert"
+    }
+  ]
+}
